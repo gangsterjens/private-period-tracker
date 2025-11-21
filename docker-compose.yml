@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+    volumes:
+      - .:/app
+    # Add any other environment variables needed for your application
+    # environment:
+    #   - DATABASE_URL=your_database_url
+    #   - SECRET_KEY=your_secret_keydock
